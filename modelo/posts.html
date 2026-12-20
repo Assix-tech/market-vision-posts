@@ -1,0 +1,51 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:O;src:url(fontes/Oswald.woff2);font-weight:200 700}
+@font-face{font-family:I;src:url(fontes/Inter-500.woff2);font-weight:500}
+@font-face{font-family:I;src:url(fontes/Inter-700.woff2);font-weight:700}
+@font-face{font-family:I;src:url(fontes/Inter-800.woff2);font-weight:800}
+:root{--rosa:#FF1A9E;--escuro:#181A23;--creme:#FFF5F8}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#333;font-family:I}
+.post{width:1080px;height:1350px;position:relative;overflow:hidden;margin-bottom:20px;color:#fff}
+/* moldura fixa da Market Vision: logo no canto, etiqueta, manchete condensada embaixo, seta */
+.logo{position:absolute;top:56px;right:60px;display:flex;align-items:center;gap:12px;font:800 26px I;letter-spacing:-.5px;z-index:3}
+.logo b{width:54px;height:54px;border-radius:14px;background:var(--rosa);display:grid;place-items:center;font:700 26px O;color:#fff;letter-spacing:0}
+.base{position:absolute;left:64px;right:64px;bottom:96px;z-index:3}
+.tag{display:inline-block;font:700 22px I;letter-spacing:3px;color:var(--rosa);margin-bottom:22px}
+.tag:before{content:"";display:inline-block;width:12px;height:12px;background:var(--rosa);border-radius:3px;margin-right:12px;vertical-align:1px}
+h1{font:700 86px/1.02 O;text-transform:uppercase;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--rosa)}
+.seta{position:absolute;right:60px;bottom:30px;font:700 60px O;color:var(--rosa);z-index:3}
+.barra{position:absolute;left:64px;bottom:58px;width:120px;height:6px;border-radius:3px;background:var(--rosa);z-index:3}
+.sombra{position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,26,35,.0) 35%,rgba(24,26,35,.85) 68%,#181A23 100%);z-index:2}
+/* post 1 */
+#p1{background:url(foto.jpg) center 20%/cover}
+/* post 2 */
+#p2{background:radial-gradient(circle at 70% 30%,#3a1530 0,#181A23 60%)}
+.zap{position:absolute;left:120px;right:120px;top:170px}
+.msg{font:500 30px/1.35 I;padding:22px 28px;border-radius:26px;margin:0 0 22px;max-width:640px;box-shadow:0 8px 18px rgba(0,0,0,.32)}
+.msg.eu{background:#fff;color:#2b2b30;border-bottom-left-radius:6px}
+.msg.bot{background:var(--rosa);margin-left:auto;border-bottom-right-radius:6px}
+.msg small{display:block;font:700 18px I;opacity:.7;margin-top:6px;text-align:right}
+/* post 3 */
+#p3{background:var(--creme);color:var(--escuro)}
+#p3 .logo{color:var(--escuro)}
+.funil{position:absolute;left:0;right:0;top:230px;display:flex;flex-direction:column;align-items:center;gap:34px}
+.etapa{height:180px;border-radius:30px;display:flex;align-items:center;gap:26px;padding:0 44px;font:800 54px I;color:#fff;box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.etapa i{font:700 64px O;font-style:normal;opacity:.55}
+.e1{width:880px;background:#FF5CB8}.e2{width:720px;background:var(--rosa)}.e3{width:560px;background:var(--escuro)}
+#p3 h1{color:var(--escuro)}
+</style></head><body>
+<div class="post" id="p1"><div class="logo"><b>MV</b>market vision</div><div class="sombra"></div>
+ <div class="base"><span class="tag">ESPECIAL</span><h1>Por que quem tem <em>mais de um negócio</em> perde vendas todo mês</h1></div><div class="barra"></div><div class="seta">→</div></div>
+<div class="post" id="p2"><div class="logo"><b>MV</b>market vision</div>
+ <div class="zap">
+  <div class="msg eu">Oi! Vi o anúncio, ainda tem vaga no curso?<small>21:47</small></div>
+  <div class="msg bot">Tem sim! 🙌 Te mandei o link com as condições de hoje.<small>21:47 · automático</small></div>
+  <div class="msg eu">Fechei! Cadê o acesso?<small>21:52</small></div>
+  <div class="msg bot">Acesso liberado ✅ Bem-vinda!<small>21:52 · automático</small></div>
+ </div><div class="sombra"></div>
+ <div class="base"><span class="tag">REPORTAGEM</span><h1>5 automações de WhatsApp que <em>vendem enquanto você dorme</em></h1></div><div class="barra"></div><div class="seta">→</div></div>
+<div class="post" id="p3"><div class="logo"><b>MV</b>market vision</div>
+ <div class="funil"><div class="etapa e1"><i>01</i>Captura</div><div class="etapa e2"><i>02</i>E-mail</div><div class="etapa e3"><i>03</i>Venda</div></div>
+ <div class="base"><span class="tag">TÁTICA</span><h1>O funil de 3 passos que <em>todo negócio online</em> precisa ter</h1></div><div class="barra"></div><div class="seta">→</div></div>
+</body></html>
