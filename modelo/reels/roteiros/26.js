@@ -1,0 +1,5 @@
+R = { dur: 12.3, clarao: 1.7, voz: null, legenda: "Pare de pagar 5 ferramentas. 💸\n\nPágina, e-mail, WhatsApp, automação e funil podem morar num painel só, com uma assinatura só.\n\nUm painel. Uma assinatura. Link na bio.\n\n#marketingdigital #automacao #ferramentasdigitais #empreendedorismo #vendasonline",
+ gancho: [{ y: 900, p: seq('Pare de pagar', 0.2, 0.2) }, { y: 1010, p: seq('5 ferramentas', 0.85, 0.2, [0, 1]) }],
+ cards: [
+  { t0: 1.8, fundo: 'escuro', els: [{ k: 'tag', txt: 'FERRAMENTAS', t: 2.0 }, { k: 'pilulas', y: 300, junta: 4.6, itens: [['Página', 2.3], ['E-mail', 2.5], ['WhatsApp', 2.7], ['Automação', 2.9], ['Funil', 3.1]], pos: [[60, 170, -0.12], [470, 250, 0.1], [110, 420, 0.08], [450, 520, -0.1], [150, 660, 0.06]] }, { k: 'tit', y: 900, ws: seq('Tudo em um só painel.', 5.0, 0.08, [3, 4]) }] },
+  { t0: 7.4, fundo: 'rosa', els: [{ k: 'tit', y: 330, px: 110, ws: seq('Um painel. Uma assinatura.', 7.7, 0.09) }, { k: 'casal', t: 8.2 }, { k: 'botao', y: 700, t: 8.8, toque: 9.8 }] }] };

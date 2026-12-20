@@ -1,0 +1,6 @@
+R = { dur: 18.6, clarao: 3.55, voz: 'audio/25-betina.mp3', legenda: "Sua página de captura precisa de 4 coisas: ✅\n\n01 Promessa clara no título\n02 Um presente que valha o contato\n03 Formulário curto\n04 Uma única chamada para agir\n\nSem menu, sem distração. Quer montar a sua em minutos? Link na bio.\n\n#paginadecaptura #landingpage #marketingdigital #captacaodeleads #funildevendas",
+ gancho: [{ y: 900, p: at('Sua página de captura', [0.2, 0.42, 0.81, 0.98]) }, { y: 1010, p: at('precisa de 4 coisas', [1.54, 2.04, 2.25, 2.79], [2, 3]) }],
+ cards: [
+  { t0: 3.6, fundo: 'claro', els: [{ k: 'tag', txt: 'CHECKLIST', t: 3.75 }, { k: 'tit', y: 250, px: 80, ws: seq('Página de captura', 3.85, 0.08, [2]) }, { k: 'rows', y: 330, mao: true, itens: [['Promessa clara no título', 4.0, 4.31], ['Presente que valha o contato', 4.1, 6.64], ['Formulário curto', 4.2, 8.94], ['Uma única chamada', 4.3, 10.65]] }] },
+  { t0: 11.9, fundo: 'escuro', els: [{ k: 'tit', y: 420, px: 130, ws: at('Sem menu.', [12.15, 12.44], [1]) }, { k: 'tit', y: 560, px: 130, ws: at('Sem distração.', [13.16, 13.45], [1]) }] },
+  { t0: 14.0, fundo: 'rosa', els: [{ k: 'tit', y: 330, px: 110, ws: at('Monte a sua em minutos.', [14.49, 14.8, 14.92, 15.21, 15.41]) }, { k: 'casal', t: 14.6 }, { k: 'botao', y: 700, t: 15.8, toque: 16.6 }] }] };
